@@ -68,6 +68,9 @@ The dataset combines five publicly available Roboflow datasets.
 | Power cable segmentation masks | 2,501 |
 | Broken cable annotations | 1,906 |
 
+![Uploading image.png…]()
+
+
 ### Download
 
 **[Download the MPCD dataset (Google Drive)](https://drive.google.com/file/d/1ipKGaDK4-8_SjzC-XMNmWoAaYQEhqfY5/view?usp=sharing)**
