@@ -113,8 +113,6 @@ For questions, issues, or contributions, please use the GitHub repository.
 
 If you use PowerLine-MTYOLO or MPCD in your research, please cite the following publication:
 
-### BibTeX
-
 ```bibtex
 @article{benelmostafa2025powerline,
   author  = {Benelmostafa, Badr-Eddine and Medromi, Hicham},
