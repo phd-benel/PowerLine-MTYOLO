@@ -139,6 +139,11 @@ This project is licensed under the **GNU Affero General Public License v3.0 (AGP
 
 See the [LICENSE](LICENSE) file for details.
 
+
+## 10. Contact
+
+For questions, bug reports, or research collaboration, please open an issue in this repository.
+
 ---
 
 ##  项目简介
@@ -188,10 +193,5 @@ PowerLine-MTYOLO 适用于以下研究领域：
 欢迎从事人工智能、计算机视觉、无人机技术、电力系统及智能电网研究的科研人员使用本项目和 MPCD 数据集开展学术研究。
 
 如在论文中使用本项目，请引用上述学术论文。
----
 
-## Contact
 
-For questions, bug reports, or research collaboration, please open an issue in this repository.
-
-**Repository:** https://github.com/phd-benel/PowerLine-MTYOLO
