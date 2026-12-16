@@ -113,10 +113,6 @@ For questions, issues, or contributions, please use the GitHub repository.
 
 If you use PowerLine-MTYOLO or MPCD in your research, please cite the following publication:
 
-Benelmostafa, B.-E.; Medromi, H. PowerLine-MTYOLO: A Multitask YOLO Model for Simultaneous Cable Segmentation and Broken Strand Detection. *Drones* **2025**, *9*, 505.
-
-**DOI:** https://doi.org/10.3390/drones9070505
-
 ### BibTeX
 
 ```bibtex
