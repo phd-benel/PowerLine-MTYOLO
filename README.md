@@ -68,7 +68,7 @@ The dataset combines five publicly available Roboflow datasets.
 | Power cable segmentation masks | 2,501 |
 | Broken cable annotations | 1,906 |
 
-<img width="2523" height="2684" alt="image" src="https://github.com/user-attachments/assets/dbebc64b-99e2-4e62-a1ed-cd8b9c45a29a" />
+<img width="720" height="720" alt="image" src="https://github.com/user-attachments/assets/dbebc64b-99e2-4e62-a1ed-cd8b9c45a29a" />
 
 
 ### Download
