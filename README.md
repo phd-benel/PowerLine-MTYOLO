@@ -185,7 +185,6 @@ PowerLine-MTYOLO 适用于以下研究领域：
 
 ### 项目资源与论文
 
-- **GitHub 项目：** https://github.com/phd-benel/PowerLine-MTYOLO
 - **学术论文（MDPI Drones, 2025）：** https://doi.org/10.3390/drones9070505
 - **MPCD 数据集：** [Google Drive](https://drive.google.com/file/d/1ipKGaDK4-8_SjzC-XMNmWoAaYQEhqfY5/view?usp=sharing)
 - **Google Colab：** [在线训练与推理](https://colab.research.google.com/drive/1A0yTIyYsBfRdpleP5uwZb8QD4S04Rrjg?usp=sharing)
